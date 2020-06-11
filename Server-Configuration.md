@@ -2,7 +2,7 @@ The sections below outline configuration options for `jotfs`. Run `jotfs -help` 
 
 ## Chunk Size
 
-By default, JotFS targets an average chunk size of 512KiB. This can be overriden with `-chunk_size` flag. It expects an integer in units of KiB, for example, `chunk_size=1024` targets 1MiB chunks.
+By default, JotFS targets an average chunk size of 512KiB. This can be overridden with `-chunk_size` flag. It expects an integer in units of KiB, for example, `chunk_size=1024` targets 1MiB chunks.
 
 > Note: once set, the chunk size for a bucket cannot currently be changed.
 
@@ -23,7 +23,7 @@ Logs are written as structured JSON to standard error. The available log levels 
   3. `warn`: logs client errors (equivalent to HTTP 4xx) and above
   4. `error`: logs only internal errors (equivalent to HTTP 5xx)
 
-The default log level is `warn`, but can be overriden with the `log_level` flag. During development, the `-debug` flag may be passed to write logs in a more human-readable format.
+The default log level is `warn`, but can be overridden with the `log_level` flag. During development, the `-debug` flag may be passed to write logs in a more human-readable format.
 
 ## TLS
 
