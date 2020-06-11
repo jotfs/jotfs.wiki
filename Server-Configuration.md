@@ -32,3 +32,12 @@ Connections between JotFS clients and servers can be secured using TLS. The TLS 
 ```
 jotfs -tls_cert="server.crt" -tls_key="server.key" <FLAGS...>
 ```
+## Vacuuming
+
+JotFS requires a vacuum process to clean up chunks from files which have been deleted. The vacuum runs automatically every three hours by default. The schedule can be configured using the `-vacuum_schedule` flag.
+
+```
+# 1 hour = 30 minutes 
+jotfs -vacuum_schedule=30
+```
+The vacuum schedule can be turned off completely by setting `-disable_vacuum`. Manual vacuums may be initiated using the `jot` client.
