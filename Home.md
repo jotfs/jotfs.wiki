@@ -1,4 +1,4 @@
-The following secitions show how to get started with `jotfs` using various storage backends. In all cases, the bucket must be created beforehand. See [Server Configuration](./Server-Configuration.md) for all options. For details on the `jot` client see [Client Configuration](./Client-Configuration) 
+The following sections show how to get started with `jotfs` using various storage backends. In all cases, the bucket must be created beforehand. See [Server Configuration](./Server-Configuration.md) for all options. For details on the `jot` client see [Client Configuration](./Client-Configuration) 
 
   - [AWS S3](#aws-s3)
   - [Google Cloud Storage](#google-cloud-storage)
@@ -6,7 +6,7 @@ The following secitions show how to get started with `jotfs` using various stora
 
 ## AWS S3 
 
-`jotfs` assumes the object store is AWS S3 by default. It will try to read credentials and congiguration from the standard locations (`$HOME/.aws` and  `$AWS_CONFIG_FILE`). Alternatively, credentials & config may be passed using the flags `-store_region`, `-store_access_key` and `-store_secret_key`.
+`jotfs` assumes the object store is AWS S3 by default. It will try to read credentials and configuration from the standard locations (`$HOME/.aws` and  `$AWS_CONFIG_FILE`). Alternatively, credentials & config may be passed using the flags `-store_region`, `-store_access_key` and `-store_secret_key`.
 
 ```
 jotfs -store_bucket="my-bucket"
