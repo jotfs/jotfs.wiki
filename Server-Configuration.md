@@ -38,6 +38,6 @@ JotFS requires a vacuum process to clean up chunks from files which have been de
 
 ```
 # Run the vacuum process every 90 minutes 
-jotfs -vacuum_schedule=90
+jotfs -vacuum_schedule=90 <FLAGS...>
 ```
 The vacuum schedule can be turned off completely by setting `-disable_vacuum`. Manual vacuums may be initiated using the `jot` client.
